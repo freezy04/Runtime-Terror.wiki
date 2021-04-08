@@ -2,7 +2,8 @@
 
 # *Packages are listed below in a hierarchical fashion and package is further explained*
 
-#Package Description
+**Package Description**
+
 So far our App consists of 1 package, with its own specific task.Here is the package that our app have:  
 
    * com.example.mobidoc
