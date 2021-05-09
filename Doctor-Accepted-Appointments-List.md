@@ -4,3 +4,8 @@
 <br/>
 
 The **Doctor Accepted Appointments List** activity displays all the appointments that the doctor accepts in the Pending Appointments List. The appointments are listed chronologically. Once a consultation is completed, a doctor can prescribe the new medication and the cost of the consultation.
+
+Doctors are able to see : 
+* Patient Name 
+* Reason for consultation 
+* Time /Date of Appointment
