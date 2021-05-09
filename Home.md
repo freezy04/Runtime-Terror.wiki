@@ -14,3 +14,5 @@ Classes within each package are in bold with short description:
 
 * com.example.mobidoc("activities"):**Login_activity, Register, No_Internet, Dashboard,MainActivity** 
 * com.example.mobidoc("Utilities"): **UserUtilities**
+
+# Software Architecture
