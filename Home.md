@@ -4,10 +4,18 @@
 
 **Package Description**
 
-So far our App consists of 1 package, with its own specific task.Here is the package that our app have:  
+So far our App consists of several packages , with its own specific task . The packages include :  
 
    * com.example.mobidoc("activities")
    * com.example.mobidoc("Utilities")
+   * com.example.mobidoc.ui
+   * com.example.mobidoc.ui.registration
+   * com.example.mobidoc.ui.login
+   * com.example.mobidoc.ui.dashbaords
+   * com.example.mobidoc.ui.profiles
+   * com.example.mobidoc.Appointments
+   * com.example.mobidoc.adapters
+   * com.example.mobidoc.models
  
 # Class Summary
 Classes within each package are in bold with a short description:
