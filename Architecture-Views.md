@@ -7,5 +7,8 @@ We use it to state the events responsible for the change in state (we do not sho
 ### *Class Diagram*
 A class diagram is a type of UML design that falls under Structural Diagrams under the umbrella of UML Design Diagrams. It is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects. The purpose of a class diagram is to show the static structure of classifiers in a system. The diagram provides a basic notation for other structure diagrams prescribed by UML. 
 
-# **Deploment View**
+# **Development View**
+
+### *Component Diagram*
+
 
