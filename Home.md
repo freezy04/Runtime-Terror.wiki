@@ -156,7 +156,7 @@ The following are typical features of a client/server application:
 
 ## Types of Client-Server Architecture
 
-##### 1-Tier Architecture
+### **1-Tier Architecture **
 
 - In the 1-tier architecture, all client/server configuration setting, user interface environment, data logic, and marketing logic system are existed on the same system. These types of services are reliable but it is very difficult tasks to handle because they contain all data in different variance, which are allotted the replication of entire work. This architecture also contain the different layers. 
 
