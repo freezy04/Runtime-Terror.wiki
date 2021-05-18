@@ -164,7 +164,7 @@ The following are typical features of a client/server application:
 
  For example – Presentation, Business, Data Access layer with using of single software package. All data is saved on the local machine. Some applications, which manage all three tiers like as MP3 player, MS Office; but these types of applications are presented under 1-tier architecture applications. 
 
-##### 2-Tier Architecture
+### **2-Tier Architecture**
 - 2-tier architecture provides the best client/server environment that helps to store user interface on the client system and all database is saved on the server machine. Business logic and database logic are existed on the client otherwise server, but they are required to be maintained. When data logic and business are gathered on the client terminal then it is known as “fat client thin server architecture”. But if Business Logic and Data Logic are controlled at the server machine then it is known as “thin client fat server architecture”.
 
  ![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/hMXD29s/2-tier.png?ezimgfmt=rs:592x355/rscb1/ng:webp/ngcb1)
@@ -186,7 +186,7 @@ The following are typical features of a client/server application:
   - All clients are totally dependent upon the manufacturer’s database.
   - Less portability means this architecture is totally dependent upon the particular database.
   
-##### 3-Tier Architecture
+### **3-Tier Architecture**
 - In this 3-tier architecture, middleware is needed because if client machine sends the request to server machine then firstly this request is received by middle layer, and finally this request is obtained to server. So, firstly response of server is received by middle layer then it is obtained to client machine. All data logic and business logic are stored on the middleware. Due to use of middleware,  to improve its flexibility and deliver excellent performance.
 
  ![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/1L1kKjh/3teir.png?ezimgfmt=rs:720x341/rscb1/ng:webp/ngcb1)
@@ -203,7 +203,7 @@ The following are typical features of a client/server application:
 
 - To increase complexity of communication in between client and server because in which middleware is also used
 
-#### N-Tier Architecture
+### **N-Tier Architecture**
 - This architecture is also known as the “Multitier Architecture”, so it is scaled form of 3-tier architecture. In this architecture, entire presentations, application processing, and data management functions are isolated from each other.
 
 ##### Benefit is:
