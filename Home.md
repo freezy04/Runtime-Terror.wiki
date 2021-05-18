@@ -160,14 +160,14 @@ The following are typical features of a client/server application:
 
 - In the 1-tier architecture, all client/server configuration setting, user interface environment, data logic, and marketing logic system are existed on the same system. These types of services are reliable but it is very difficult tasks to handle because they contain all data in different variance, which are allotted the replication of entire work. This architecture also contain the different layers. 
 
-https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/kG4qWqR/1teir.png?ezimgfmt=rs:500x344/rscb1/ng:webp/ngcb1
+ ![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/kG4qWqR/1teir.png?ezimgfmt=rs:500x344/rscb1/ng:webp/ngcb1)
 
  For example – Presentation, Business, Data Access layer with using of single software package. All data is saved on the local machine. Some applications, which manage all three tiers like as MP3 player, MS Office; but these types of applications are presented under 1-tier architecture applications. 
 
 ##### 2-Tier Architecture
 - 2-tier architecture provides the best client/server environment that helps to store user interface on the client system and all database is saved on the server machine. Business logic and database logic are existed on the client otherwise server, but they are required to be maintained. When data logic and business are gathered on the client terminal then it is known as “fat client thin server architecture”. But if Business Logic and Data Logic are controlled at the server machine then it is known as “thin client fat server architecture”.
 
-https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/hMXD29s/2-tier.png?ezimgfmt=rs:592x355/rscb1/ng:webp/ngcb1
+ ![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/hMXD29s/2-tier.png?ezimgfmt=rs:592x355/rscb1/ng:webp/ngcb1)
 
   In this architecture, client and server machines are connected directly incorporation because if client is firing any input for server terminal then in between should not any intermediate. So, it delivers the output with fastest rate and to ignore misunderstanding between the other clients. For example – online ticket reservations program, in which 2-tier architecture is used.
 
@@ -189,7 +189,7 @@ https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/hMXD29s/2-tier.png?ezimgfmt=rs
 ##### 3-Tier Architecture
 - In this 3-tier architecture, middleware is needed because if client machine sends the request to server machine then firstly this request is received by middle layer, and finally this request is obtained to server. So, firstly response of server is received by middle layer then it is obtained to client machine. All data logic and business logic are stored on the middleware. Due to use of middleware,  to improve its flexibility and deliver excellent performance.
 
-https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/1L1kKjh/3teir.png?ezimgfmt=rs:720x341/rscb1/ng:webp/ngcb1
+ ![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/1L1kKjh/3teir.png?ezimgfmt=rs:720x341/rscb1/ng:webp/ngcb1)
 
 - 3-tier architecture is divided into 3 layers such as presentation layer (Client Tier), Application layer (Business Tier) and Database layer (Data Tier). Client machine handles the presentation layer, Application layer controls the Application layer, and finally Server machine takes care of Database layer.
 
