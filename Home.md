@@ -149,3 +149,55 @@ The following are typical features of a client/server application:
 4. Multiple client programs can request services from a single server program
 5. A server program can provide multiple services
 6. Typically, the server program runs on a machine that is remote from the machine running the client program
+
+
+
+## Types of Client-Server Architecture
+
+##### 1-Tier Architecture
+
+- In the 1-tier architecture, all client/server configuration setting, user interface environment, data logic, and marketing logic system are existed on the same system. These types of services are reliable but it is very difficult tasks to handle because they contain all data in different variance, which are allotted the replication of entire work. This architecture also contain the different layers. 
+ For example – Presentation, Business, Data Access layer with using of single software package. All data is saved on the local machine. Some applications, which manage all three tiers like as MP3 player, MS Office; but these types of applications are presented under 1-tier architecture applications. 
+
+##### 2-Tier Architecture
+- 2-tier architecture provides the best client/server environment that helps to store user interface on the client system and all database is saved on the server machine. Business logic and database logic are existed on the client otherwise server, but they are required to be maintained. When data logic and business are gathered on the client terminal then it is known as “fat client thin server architecture”. But if Business Logic and Data Logic are controlled at the server machine then it is known as “thin client fat server architecture”.
+
+  In this architecture, client and server machines are connected directly incorporation because if client is firing any input for server terminal then in between should not any intermediate. So, it delivers the output with fastest rate and to ignore misunderstanding between the other clients. For example – online ticket reservations program, in which 2-tier architecture is used.
+
+ ##### Benefits are:
+  
+   
+  - Easy to design all applications
+  - Maximum user satisfaction
+  - Implementation of Homogeneous Environment
+  - Best performance
+ 
+##### Limitations are:
+
+  - Poor performance due to grow number of connections of each user
+  - Less security
+  - All clients are totally dependent upon the manufacturer’s database.
+  - Less portability means this architecture is totally dependent upon the particular database.
+  
+##### 3-Tier Architecture
+- In this 3-tier architecture, middleware is needed because if client machine sends the request to server machine then firstly this request is received by middle layer, and finally this request is obtained to server. So, firstly response of server is received by middle layer then it is obtained to client machine. All data logic and business logic are stored on the middleware. Due to use of middleware,  to improve its flexibility and deliver excellent performance.
+
+- 3-tier architecture is divided into 3 layers such as presentation layer (Client Tier), Application layer (Business Tier) and Database layer (Data Tier). Client machine handles the presentation layer, Application layer controls the Application layer, and finally Server machine takes care of Database layer.
+
+##### Benefits are:
+
+ - Best performed data integrity
+ - Improved security to 2-tier architecture
+ - Hide database structure
+
+##### Limitation is:
+
+- To increase complexity of communication in between client and server because in which middleware is also used
+
+#### N-Tier Architecture
+- This architecture is also known as the “Multitier Architecture”, so it is scaled form of 3-tier architecture. In this architecture, entire presentations, application processing, and data management functions are isolated from each other.
+
+##### Benefit is:
+ - It delivers the flexible and reusable applications.
+##### Limitation is:
+ - Harder to implement because it uses the complex structure (componentization of tiers)
