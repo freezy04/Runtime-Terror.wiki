@@ -159,6 +159,8 @@ The following are typical features of a client/server application:
 - In the 1-tier architecture, all client/server configuration setting, user interface environment, data logic, and marketing logic system are existed on the same system. These types of services are reliable but it is very difficult tasks to handle because they contain all data in different variance, which are allotted the replication of entire work. This architecture also contain the different layers. 
  For example – Presentation, Business, Data Access layer with using of single software package. All data is saved on the local machine. Some applications, which manage all three tiers like as MP3 player, MS Office; but these types of applications are presented under 1-tier architecture applications. 
 
+![](https://digitalthinkerhelp.com/ezoimgfmt/i.ibb.co/QkvfjDh/cna.png?ezimgfmt=rs:600x360/rscb1/ng:webp/ngcb1)
+
 ##### 2-Tier Architecture
 - 2-tier architecture provides the best client/server environment that helps to store user interface on the client system and all database is saved on the server machine. Business logic and database logic are existed on the client otherwise server, but they are required to be maintained. When data logic and business are gathered on the client terminal then it is known as “fat client thin server architecture”. But if Business Logic and Data Logic are controlled at the server machine then it is known as “thin client fat server architecture”.
 
