@@ -17,9 +17,6 @@ A component diagram, also known as a UML component diagram, describes the organi
 ### *Activity Diagram*
 Activity Diagrams are used to illustrate the flow of control in a system and refer to the steps involved in the execution of a use case. They model sequential and concurrent activities using activity diagrams. Essentially, the diagrams depict workflows visually using an activity diagram. An activity diagram focuses on the condition of flow and the sequence in which it happens. As designers, we describe or depict what causes a particular event using an activity diagram. An activity diagram portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. 
 
-### *Sequence Diagram*
-A sequence diagram is the most commonly used interaction diagram. An interaction diagram is used to show the interactive behaviour of a system. A sequence diagram simply depicts the interaction between objects in sequential order i.e. the order in which these interactions take place. We can also use the terms event diagrams or event scenarios to refer to a sequence diagram. Sequence diagrams describe how and in what order the objects in a system function. These diagrams are widely used by businessmen and software developers to document and understand requirements for new and existing systems.
-
 # **Physical View**
 
 ### *Deployment Diagram*
