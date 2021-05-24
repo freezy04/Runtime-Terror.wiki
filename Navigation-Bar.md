@@ -1,4 +1,4 @@
-<img src = "https://drive.google.com/uc?export=view&id=1YjE7nnD2kXmMOwTrfeIbygI7gOCB0HnY" width = '50%' height = "50%"/>
+<img src = "https://drive.google.com/uc?export=view&id=1rG0hAT7J0DR6yPMwdbv0ozKYhhS7vX4L" width = '20%' height = "20%"/>
 
 The Dashboards for the Doctor ( on the left ) and the Patient ( on the right ), this page acts like a hyperlink board that creates a connection between the various activities allowing for ease of movement for the user to navigate between activities. 
 
