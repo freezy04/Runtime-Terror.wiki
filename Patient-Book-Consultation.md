@@ -1,4 +1,6 @@
-<img src = "https://drive.google.com/uc?export=view&id=1D_8mQtgYx2I8UUlXlPbPRGgY36ZJNu-n" width = "60%" height = "60%" />
+<img src = "https://drive.google.com/uc?export=view&id=1RV0wPlp_LHYUq5g6bAmJ2ikGsjtxCOhO" width = "30%" height = "30%" />
+<img src = "https://drive.google.com/uc?export=view&id=13p-eDvK6OdrLmlR4Bu2wW1yfJlBLXahD" width = "30%" height = "30%" />
+
 <br/>
 <br/>
 
